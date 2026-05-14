@@ -75,6 +75,9 @@ cpu_a.type()
 gpu_a=cpu_a.cuda()
 gpu_a.type()
 
+cpu_b=gpu_a.cpu()
+cpu_b.type()
+
 #使用torch.cuda.is_available()来确定是否有cuda设备
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 print(device)
